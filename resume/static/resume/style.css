@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(rgb(246, 248, 248),rgb(255, 0, 43));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+    min-height: 100vh;
+}
+nav{
+    text-align: center;
+    background-color: rgb(235, 162, 135);
+    width: 100%;
+    padding: 20px 0;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+
+}
+
+nav a:hover{
+    background:rgb(255, 0, 217);
+}
+
+container{
+    background-color: plum;
+}
